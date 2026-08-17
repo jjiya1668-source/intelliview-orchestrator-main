@@ -11,7 +11,7 @@ redis==5.2.1
 flower==2.0.1
 
 # === Database / ORM ===
-sqlalchemy==2.0.51
+sqlalchemy==2.0.52
 psycopg2-binary==2.9.12
 alembic==1.18.5
 
